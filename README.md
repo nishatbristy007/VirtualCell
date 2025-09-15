@@ -2,7 +2,7 @@
 Gene Perturbation Prediction for Known and Unknown Cell Types
 ---
 
-  - Implemented and validated linear model from [Constantin et al.](https://www.nature.com/articles/s41592-025-02772-6) on 5 benchmarking datasets (jurkat, helpg2, k562, k562_gwps, rpe1) provided by ArcInstiture Virtual Cell Challenge.
+  - Implemented and validated linear model on 5 benchmarking datasets (jurkat, helpg2, k562, k562_gwps, rpe1) provided by ArcInstiture Virtual Cell Challenge.
     
 ## Results
 - Result on hepg2 dataset: The best matched test perturbation and MSE, R2 and Pearson of the test perturbations.
